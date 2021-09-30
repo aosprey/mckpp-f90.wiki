@@ -26,6 +26,6 @@ See the [project board](https://github.com/aosprey/mckpp-f90/projects/1) for cur
 
 The project plans for KPP are outlined in a series of slides:
 * Overview
-* Code development plans
+* Code management and development plans
 * MPI parallelisation
 
