@@ -21,3 +21,11 @@ There is also:
 * Some information about [KPP on Archer2](http://cms.ncas.ac.uk/wiki/Archer2#KPP)
 
 ## Code development plans ##
+
+See the [project board](https://github.com/aosprey/mckpp-f90/projects/1) for current work status. 
+
+The project plans for KPP are outlined in a series of slides:
+* Overview
+* Code development plans
+* MPI parallelisation
+
