@@ -24,7 +24,7 @@ There is also:
 
 See the [project board](https://github.com/aosprey/mckpp-f90/projects/1) for current work status. 
 
-The project plans for KPP are outlined in a series of slides:
+The project plans for KPP are outlined in a series of presentations:
 * [Overview](files/KPP_overview.pdf)
 * [Code management and development plans](KPP_status_and_plans.pdf)
 * [MPI parallelisation](KPP_MPI_parallelisation.pdf)
