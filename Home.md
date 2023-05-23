@@ -23,7 +23,7 @@ There is also:
 ## Code development plans ##
 
 The project plans for KPP:
-* [Plans and status](KPP_status_and_plans.pdf): Ideas for code management, details of the infrastructure work done so far, and a plan for remaining work. 
+* [Plans and status](files/KPP_status_and_plans.pdf): Ideas for code management, details of the infrastructure work done so far, and a plan for remaining work. 
 * [MPI parallelisation](KPP_MPI_parallelisation.pdf)
 * [Code overview](files/KPP_overview.pdf)
 
