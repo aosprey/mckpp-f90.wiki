@@ -1,6 +1,6 @@
 ## Code repository ##
 
-This repository holds the development of a MPI parallel version of the KPP ocean model written in modern Fortran. [These slides](https://docs.google.com/presentation/d/1vCDRBh9s3WbHdrsrP7ZD6qfTwlr_txAHVKIqG7vJHCI/edit?usp=sharing) provide an overview of the code developments, work done so far, and plan for remaining work. 
+This repository holds the development of a MPI parallel version of the KPP ocean model written in modern Fortran. [These slides](https://docs.google.com/presentation/d/1vCDRBh9s3WbHdrsrP7ZD6qfTwlr_txAHVKIqG7vJHCI/edit?usp=sharing) provide an overview of the code developments, work done so far, and plan for remaining work. See also: https://github.com/aosprey/mckpp-f90/projects/1
 
 ## Other versions ## 
 
